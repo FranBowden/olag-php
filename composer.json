@@ -1,0 +1,7 @@
+{
+    "name": "franbowden/olap-php",
+    "require": {
+        "aws/aws-sdk-php": "^3.414",
+        "vlucas/phpdotenv": "^5.8"
+    }
+}
